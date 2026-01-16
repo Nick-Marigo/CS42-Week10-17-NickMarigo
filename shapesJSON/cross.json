@@ -1,0 +1,31 @@
+{
+	"generator_info": "Shape definitions generated with PhysicsEditor. Visit https://www.codeandweb.com/physicseditor",
+	"cross": {
+		"type": "fromPhysicsEditor",
+		"label": "cross",
+		"isStatic": false,
+		"density": 0.10000000149011612,
+		"restitution": 0,
+		"friction": 0.10000000149011612,
+		"frictionAir": 0.009999999776482582,
+		"frictionStatic": 0.5,
+		"collisionFilter": {
+			"group": 0,
+			"category": 1,
+			"mask": 255
+		},
+		"fixtures": [
+			{
+				"label": "",
+				"isSensor": false,
+				"vertices": [
+					[ { "x":139, "y":29 }, { "x":87, "y":29 }, { "x":82, "y":83 }, { "x":85, "y":194 }, { "x":88, "y":197 }, { "x":144, "y":142 } ],
+					[ { "x":197, "y":138 }, { "x":197, "y":87 }, { "x":193, "y":84 }, { "x":142, "y":81 }, { "x":144, "y":142 } ],
+					[ { "x":140, "y":195 }, { "x":144, "y":142 }, { "x":88, "y":197 } ],
+					[ { "x":32, "y":141 }, { "x":83, "y":144 }, { "x":82, "y":83 }, { "x":31, "y":85 }, { "x":28, "y":88 }, { "x":28, "y":133 } ],
+					[ { "x":84, "y":32 }, { "x":82, "y":83 }, { "x":87, "y":29 } ]
+				]
+			}
+		]
+	}
+}
